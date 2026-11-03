@@ -1,0 +1,41 @@
+{
+  "manifestVersion": 2,
+  "id": "official.backgrounds",
+  "version": "1.1.0",
+  "displayName": "官方背景",
+  "description": "可选安装的 Loom Studio 背景图片资源",
+  "author": "Loom Studio",
+  "icon": "./icon.png",
+  "engines": {
+    "studio": "^0.1.0"
+  },
+  "modules": [],
+  "contributes": {
+    "backgrounds": [
+      {
+        "id": "34a8996751db3a9db47846c4afe0779c8086b623c6eea43a943c0a60e6a7b685",
+        "name": "back4",
+        "description": "back4",
+        "image": "Assets/back4.png"
+      },
+      {
+        "id": "af7400a95e53a5227115b7a906151cbdbd14031f49aadad774e0e8505ddd4d54",
+        "name": "sfw__scenery__wide_shot__architectural_interior__n-0",
+        "description": "sfw__scenery__wide_shot__architectural_interior__n-0",
+        "image": "Assets/sfw__scenery__wide_shot__architectural_interior__n-0.png"
+      },
+      {
+        "id": "93e5997f4dd13f2c2acf0338d3b749329bdfee65c1591d99541aa4b186c42911",
+        "name": "sfw__scenery__wide_shot__streetscape__no_humans__e-1",
+        "description": "sfw__scenery__wide_shot__streetscape__no_humans__e-1",
+        "image": "Assets/sfw__scenery__wide_shot__streetscape__no_humans__e-1.png"
+      },
+      {
+        "id": "46e116b6dfbeb37cfe37b5cb8c5aa7c14ffac5313a2a92abf237a65ac82fbc20",
+        "name": "sfw__scenery__wide_shot__urban_streetscape__no_hum-0",
+        "description": "sfw__scenery__wide_shot__urban_streetscape__no_hum-0",
+        "image": "Assets/sfw__scenery__wide_shot__urban_streetscape__no_hum-0.png"
+      }
+    ]
+  }
+}
